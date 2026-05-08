@@ -1,0 +1,14 @@
+{
+  "valid_user": {
+    "email": "vhhai2212@gmail.com",
+    "password": "gAAAAABp_gGpXRRQ-Y3xKXcfSbf36bhP5oKwkB-GzfuwTA996hisZVSlpS2KbqTVPgmWne7B2duLGsYPIYsh0yY3m_anaahSQQ=="
+  },
+  "invalid_user": {
+    "email": "user_invalid@example.com",
+    "password": "gAAAAABp_gGp-fy_gtC5zRJnnwqBkWJ-0lsfzzvm2hMTvz2mHMfZPsLyk7JstQeGNKBBCPVe1gS7tYqeDVUWAJ-TV0HdJ1C5pA=="
+  },
+  "valid_user_2": {
+    "phone": "0816838212",
+    "password": "gAAAAABp_gGp0Z2L9mfgTmjuq8kd_4iDjQhL3Zo24lhAYeZijQcms1V3nv8GAsCQtCWam1FoN5U0h-aZS3v7SPvTAtulSEc0RA=="
+  }
+}

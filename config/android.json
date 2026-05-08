@@ -1,0 +1,8 @@
+{
+  "platformName": "Android",
+  "appium:deviceName": "${DEVICE_NAME:emulator-5554}",
+  "appium:appPackage": "${APP_PACKAGE:com.traveloka.android}",
+  "appium:appActivity": "${APP_ACTIVITY:com.traveloka.android.appentry.splash.AlternativeIconAlias}",
+  "appium:automationName": "UiAutomator2",
+  "appium:noReset": false
+}

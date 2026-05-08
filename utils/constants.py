@@ -1,0 +1,8 @@
+ANDROID_PACKAGE = "com.traveloka.android"
+IOS_BUNDLE_ID = "com.traveloka.ios"
+
+DEFAULT_TIMEOUT = 10
+MAX_SWIPES = 5
+SWIPE_DURATION = 800
+
+APPIUM_SERVER_URL = "http://127.0.0.1:4723"

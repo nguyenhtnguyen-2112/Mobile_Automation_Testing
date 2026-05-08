@@ -1,0 +1,8 @@
+{
+  "platformName": "iOS",
+  "appium:platformVersion": "${IOS_VERSION:15.0}",
+  "appium:deviceName": "${DEVICE_NAME:iPhone Simulator}",
+  "appium:bundleId": "${BUNDLE_ID:com.traveloka.ios}",
+  "appium:automationName": "XCUITest",
+  "appium:noReset": false
+}
